@@ -11,7 +11,7 @@ const CONFIG = {
   nameTooltip: "dc : brvzil",
   nameEffect: "none",
   statusText: "GEEK ",
-  tabTitle: "@Brvziil",
+  tabTitle: "@𝘽𝙧𝙫𝙯𝙞𝙞𝙡",
   entrySymbol: "click to enter...",
   // Lanyard API — laisser "" pour désactiver le live
   lanyardUserId: "742341212253585428",
